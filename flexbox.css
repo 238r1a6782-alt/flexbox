@@ -1,0 +1,50 @@
+.body{
+    padding: 0;
+    margin: 0;
+}
+.navbar{
+    display: flex;
+    flex-direction: row;
+    background-color: black;
+    color: white;
+    height: 40px;
+}
+.menu{
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    margin-left: 50rem;
+    gap: 5px;
+}
+li{
+    padding: 7px;
+}
+li:hover{
+    background-color: rgb(228, 190, 25);
+    border-radius: 4px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    font-size: larger;
+}
+.boxes{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+.box{
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.box:hover{
+    background-color: lightgray;
+}
